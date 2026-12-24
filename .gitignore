@@ -1,0 +1,13 @@
+.env*
+!.env.example
+*.local
+session*.json
+*.pem
+*.key
+.openai/
+.codex/
+.wrangler/
+node_modules/
+dist/
+.DS_Store
+*.log

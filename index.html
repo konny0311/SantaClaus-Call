@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サンタさんとおはなし</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#073e38;color:#fff9e8;font:16px/1.7 system-ui;text-align:center}
+main{max-width:580px;margin:auto;padding:5vh 20px}
+img{display:block;width:min(100%,49svh,440px);margin:18px auto;border:2px solid #e4bd76;border-radius:28px;box-shadow:0 10px 34px #00272088}
+h1{font-size:clamp(22px,6vw,32px);margin:0}p{margin:6px 0 20px}
+button{font:inherit;font-weight:bold;color:white;background:#c33130;border:2px solid #ffcd97;border-radius:40px;padding:14px 32px;cursor:pointer;min-width:220px}
+button:disabled{opacity:.65}button:hover{background:#ae2629}small{display:block;margin:16px auto;color:#c2ded4}
+#call.answer{background:#14734d}#decline{display:block;margin:12px auto;background:transparent;border:none;min-width:0;padding:5px}#decline[hidden]{display:none}</style>
+<main>
+<img src="/santa.png" alt="雪景色を背に微笑むサンタさん">
+<h1>サンタさんとおはなし</h1>
+<p id="state" role="status"></p>
+<audio autoplay playsinline></audio>
+<button id="call">開始</button>
+<button id="play" hidden>音声を再生する</button>
+
+
+<button id="decline" hidden>出ない</button><audio id="ring" preload="auto" loop src="/ring.wav"></audio></main><script src="/call.js"></script></html>
